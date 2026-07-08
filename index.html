@@ -9,6 +9,111 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" href="images/seal.png" type="image/png">
     <link rel="stylesheet" type="text/css" href="stylesheet.css">
+
+    <style>
+      .publication-section {
+        margin-top: 0.25rem;
+      }
+
+      .publication-heading {
+        margin: 1.6rem 2.5% 0.45rem 2.5%;
+        padding-bottom: 0.35rem;
+        border-bottom: 1px solid #d0d0d0;
+        font-size: 24px;
+        line-height: 1.2;
+        letter-spacing: 0.01em;
+      }
+
+      .additional-heading {
+        margin-top: 1.9rem;
+      }
+
+      .publication-table {
+        margin-bottom: 0.4rem;
+      }
+
+      .pub-row {
+        transition: background-color 0.15s ease;
+      }
+
+      .pub-row:hover {
+        background-color: #fafafa;
+      }
+
+      .pub-image img {
+        width: 200px;
+        max-width: 100%;
+        border-radius: 8px;
+      }
+
+      .pub-details {
+        line-height: 1.45;
+        font-size: 15px;
+      }
+
+      papertitle {
+        font-size: 17px;
+        font-weight: 700;
+        line-height: 1.3;
+      }
+
+      .pub-authors {
+        color: #222;
+      }
+
+      .pub-venue {
+        color: #444;
+      }
+
+      .pub-tag {
+        color: rgb(204, 29, 29);
+        font-weight: 700;
+        font-style: normal;
+      }
+
+      .abstract-toggle {
+        cursor: pointer;
+        color: #2e4053;
+        font-size: 14px;
+        text-decoration: none;
+      }
+
+      .paper-abstract {
+        margin-top: 0.55rem;
+        max-width: 96%;
+      }
+
+      .paper-abstract p {
+        margin: 0;
+        color: #444;
+        font-size: 14px;
+        line-height: 1.55;
+        text-align: justify;
+      }
+
+      @media (max-width: 700px) {
+        .publication-heading {
+          font-size: 21px;
+        }
+
+        .pub-image {
+          display: block;
+          width: 100% !important;
+          padding-bottom: 4px !important;
+        }
+
+        .pub-details {
+          display: block;
+          width: 100% !important;
+          padding-top: 4px !important;
+          font-size: 14px;
+        }
+
+        papertitle {
+          font-size: 16px;
+        }
+      }
+    </style>
     
   </head>
 
@@ -29,22 +134,22 @@
               </p>
 
                 <p> 
-                I am a first-year PhD student in Computer Science at the University of Southern California, advised by <a href="https://viterbi-web.usc.edu/~ruishanl/"> Ruishan Liu</a> in the <a href="https://viterbi-web.usc.edu/~ruishanl/">Laboratory for Machine Learning, Health and Biomedicine</a>. 
+                Hello, my name is Konghao Zhao. I am a second-year PhD student in Computer Science at the University of Southern California, advised by <a href="https://viterbi-web.usc.edu/~ruishanl/"> Ruishan Liu</a> in the <a href="https://viterbi-web.usc.edu/~ruishanl/">Laboratory for Machine Learning, Health and Biomedicine</a>. 
                 </p>
                 
-                
+            
                 <p>
-                  <b style="color: rgb(204, 29, 29)">My current research focuses on AI in healthcare, specifically on patient-trial matching tasks</b>. I aim to design and implement high-performance, interpretable, and reliable ML/AI solutions for high-stakes human health applications. 
+                  <b style="color: rgb(204, 29, 29)">My current research focuses on AI in healthcare, specifically on clinical trials designs and multi-modal analysis</b>. I aim to design and implement high-performance, interpretable, and reliable ML/AI solutions for high-stakes human health applications. 
                 </p>
 
                 <p>
-                I obtained a B.S. degree with <i>Magna Cum Laude</i> in CS and Math at Wake Forest University, where I was fortunate to conduct research as an undergraduate researcher at the <a href="https://nataliakhuri.com/DataMineLab/"> Wake Forest DataMine Research Group</a> advised by <a href="https://nataliakhuri.com/">Natalia Khuri</a>.
+                I obtained a B.S. degree in CS and a B.A. degree in Math with <i>Magna Cum Laude</i> at Wake Forest University, where I was fortunate to conduct research as an undergraduate researcher at the <a href="https://nataliakhuri.com/DataMineLab/"> Wake Forest DataMine Research Group</a> advised by <a href="https://nataliakhuri.com/">Natalia Khuri</a>.
                 My research were primarily based on leveraging multi-objective optimization and ML/AI approaches to build solutions for applications related to single-cell RNA Sequencing data. 
                 </p>
 
                 <p>
-                I also interned as a summer scholar at Carnegie Mellon Robotics Institue <a href="https://www.cs.cmu.edu/%7Esoftagents/">Advanced Agent-Robotics Technology Lab</a> advised by <a href="https://www.cs.cmu.edu/~sycara/">Katia Sycara</a>,
-                where my focus is to improve the performance and interpretability of Concept Bottleneck Models.
+                I interned at Boehringer Ingelheim in the Global Experimental Medicine Data Analysis and Biostatistics group in Fall 2025 and returned in Summer 2026, advised by <a href="https://www.linkedin.com/in/dacheng-liu-3566234/">Dacheng Liu</a>, focusing on clinical data science for Phase I oncology clinical trial design. 
+                Previously, I was a summer scholar at Carnegie Mellon Robotics Institute's <a href="https://www.cs.cmu.edu/%7Esoftagents/">Advanced Agent-Robotics Technology Lab</a>, advised by <a href="https://www.cs.cmu.edu/~sycara/">Katia Sycara</a>, where I worked on improving the performance and interpretability of Concept Bottleneck Models.
                 </p>
 
                 <p style="text-align:center">
@@ -66,245 +171,176 @@
             </tr>
           </tbody></table>
 
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <h2><b>Recent News</b></h2>
-            <ul id="recentNews">
-                <li><b>May 2024</b>: I was awarded <b style="color: rgb(204, 29, 29)">Sawyer Price</b> from Wake Forest Computer Science Department. The <a hef="https://cs.wfu.edu/academics/bachelors-degree/sawyer-prize/">price</a> is awarded each year to the most outstanding graduating senior in computer science
-                  as selected by the faculty.
-                <li><b>Jan 2024</b>: I was selected for <b style="color: rgb(204, 29, 29)">Honorable Mention</b> of the 2024 Computing Research Association's (CRA) <a href="https://cra.org/crae/awards/cra-outstanding-undergraduate-researchers/">Outstanding Undergraduate Researcher Award (URA)</a>.
-                <li><b>Dec 2023</b>: Our team Daemon Deacon was placed <b style="color: rgb(204, 29, 29)">4th overall</b> in the <a href="https://sc23.supercomputing.org/students/indyscc/">Student Cluster Competition (IndySCC)</a>, and we were the <b style="color: rgb(204, 29, 29)">top</b> US team.
-            </ul>
-            <h2 id="olderNewsHeader" onclick="toggleOlderNews()" style="cursor: pointer;">
-                <span style="font-size: 18px;">&#9658; Older News</span>
-            </h2>            
-            <ul id="olderNews" style="display:none;">
-              <li>:)))))</li>
-            </ul>
 
             <p>
             </p>
 
-            <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <h2><b>Publications</b></h2>
-            <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/thesis.png" alt="bow" style="border-style: none" width="200">
+                      <section class="publication-section">
+            <h2 class="publication-heading"><b>Selected Publications</b></h2>
+            <table class="publication-table" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+              <tbody>
+              <tr class="pub-row" onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
+                <td class="pub-image" style="padding:16px 20px;width:25%;vertical-align:middle">
+                  <img src="images/miccai.png" alt="RadSLDP: Selective Local Differential Privacy for Radiology Vision-Language Models" style="border-style:none" width="200">
                 </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a<papertitle><a href="https://github.com/SheltonZhaoK/MOGA_Coreset">Multi-Objective Coreset Selection for Data-Centric QSAR Modeling</a></papertitle> </a>
-                  </a>
+                <td class="pub-details" style="padding:16px 20px;width:75%;vertical-align:middle">
+                  <papertitle>RadSLDP: Selective Local Differential Privacy for Radiology Vision-Language Models</papertitle>
                   <br>
-                    <b>Konghao Zhao</b>, Yimin Wang, Natalia Khuri
+                  <span class="pub-authors"><strong>Konghao Zhao</strong>, Xinyang Xu, Runhui Xu, Yutaka Natsuaki, Wenjie Xiong, Sai Praneeth Karimireddy, and Ruishan Liu</span>
                   <br>
-                    <em style="color: rgb(204, 29, 29)">Under Review</em>
+                  <span class="pub-venue">September 2026, Medical Image Computing and Computer-Assisted Intervention (MICCAI)</span>
                   <br>
-                    [
-                    <a href="https://github.com/SheltonZhaoK/MOGA_Coreset">Code</a> 
-                    ]
+                  <em class="pub-tag">Regular Paper</em>
                   <br>
-                <a onclick="toggleDescription(this)" style="cursor: pointer; color: #2e4053;">▶ Show Abstract</a>
-                <div id="description" style="display:none;">
-                  <p>
-                    Coming soon
-                  </p>
-                </div>
+                  <a onclick="toggleDescription(this)" class="abstract-toggle">▶ Show Abstract</a>
+                  <div class="paper-abstract" style="display:none;">
+                    <p>Medical Vision–Language Models (VLMs) for radiology report generation are often fine-tuned by external developers due to hospitals’ limited computational infrastructure. It requires sensitive patient data to be transmitted to untrusted training environments, which creates privacy risks. Standard Differential Privacy protects the trained model but assumes trusted access to raw data, making it unsuitable for untrusted external training. Local Differential Privacy (LDP) enables privacy-preserving training in untrusted settings by perturbing all text token embeddings before transmission but significantly degrading clinical utility. We observe that clinical reports contain both image-inferable and non-inferable content and define the non-inferable portion as nonvisual clinical context (NVCC), such as demographics and medical history, which constitutes the primary privacy risk. To preserve privacy while maintaining utility, we propose RadSLDP, a selective LDP mechanism that perturbs only expert-validated NVCC token embeddings, with each protected token embedding satisfying formal per-token (ε, δ)-LDP via the Gaussian mechanism. As a result, RadSLDP matches or outperforms uniform LDP in 94% of comparisons, including 29/36 improvements and 5/36 ties. It improves BLEU-4 by 24–77% and CheXbert Micro-F1 by 87–108% on ReXGradient dataset. RadSLDP also exhibits lower performance variability across privacy budgets, enabling practical privacy-preserving VLM fine-tuning in untrusted settings.</p>
+                  </div>
                 </td>
               </tr>
+              <tr class="pub-row" onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
+                <td class="pub-image" style="padding:16px 20px;width:25%;vertical-align:middle">
+                  <img src="images/ML_IMS.jpg" alt="An Ensemble Machine Learning Approach for Benchmarking and Selection of scRNA-seq Integration Methods" style="border-style:none" width="200">
+                </td>
+                <td class="pub-details" style="padding:16px 20px;width:75%;vertical-align:middle">
+                  <a href="https://dl.acm.org/doi/10.1145/3584371.3613072"><papertitle>An Ensemble Machine Learning Approach for Benchmarking and Selection of scRNA-seq Integration Methods</papertitle></a>
+                  <br>
+                  <span class="pub-authors"><strong>Konghao Zhao</strong>, Sapan Bhandari, Nathan P. Whitener, Jason M. Grayson, and Natalia Khuri</span>
+                  <br>
+                  <span class="pub-venue">September 2023, ACM-BCB</span>
+                  <br>
+                  <em class="pub-tag">Top 10% Oral Presentation</em>
+                  <br>
+                  <a onclick="toggleDescription(this)" class="abstract-toggle">▶ Show Abstract</a>
+                  <div class="paper-abstract" style="display:none;">
+                    <p>Accurate integration of high-dimensional single-cell sequencing datasets is important for the construction of cell atlases and for the discovery of biomarkers. Because the performance of integration methods varies in different scenarios and on different datasets, it is important to provide end users with an automated system for the benchmarking and selection of the best integration among several alternatives. Here, we present a system that uses an ensemble of auditors, trained by supervised machine learning, which quantifies residual variability of integrated data and automatically selects the integration with the smallest difference between observed and expected batch effects. A rigorous and systematic validation was performed using 6 popular integration methods and 52 benchmark datasets. Algorithmic and data biases were uncovered and shortcomings of existing validation metrics were examined. Our results demonstrate the utility, validity, flexibility and consistency of the proposed approach.</p>
+                  </div>
+                </td>
+              </tr>
+              <tr class="pub-row" onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
+                <td class="pub-image" style="padding:16px 20px;width:25%;vertical-align:middle">
+                  <img src="images/MOGA.png" alt="Multi-Objective Genetic Algorithm for Cluster Analysis of Single-Cell Transcriptomes" style="border-style:none" width="200">
+                </td>
+                <td class="pub-details" style="padding:16px 20px;width:75%;vertical-align:middle">
+                  <a href="https://www.mdpi.com/2075-4426/13/2/183"><papertitle>Multi-Objective Genetic Algorithm for Cluster Analysis of Single-Cell Transcriptomes</papertitle></a>
+                  <br>
+                  <span class="pub-authors"><strong>Konghao Zhao</strong>, Jason M. Grayson, and Natalia Khuri</span>
+                  <br>
+                  <span class="pub-venue">January 2023, Journal of Personalized Medicine</span>
+                  <br>
+                  <em class="pub-tag">Monthly Cover</em>
+                  <br>
+                  <a onclick="toggleDescription(this)" class="abstract-toggle">▶ Show Abstract</a>
+                  <div class="paper-abstract" style="display:none;">
+                    <p>Cells are the basic building blocks of human organisms, and the identification of their types and states in transcriptomic data is an important and challenging task. Many of the existing approaches to cell-type prediction are based on clustering methods that optimize only one criterion. In this paper, a multi-objective Genetic Algorithm for cluster analysis is proposed, implemented, and systematically validated on 48 experimental and 60 synthetic datasets. The results demonstrate that the performance and the accuracy of the proposed algorithm are reproducible, stable, and better than those of single-objective clustering methods. Computational run times of multi-objective clustering of large datasets were studied and used in supervised machine learning to accurately predict the execution times of clustering of new single-cell transcriptomes.</p>
+                  </div>
+                </td>
+              </tr>
+              </tbody>
+            </table>
 
-              <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/CBM.png" alt="bow" style="border-style: none" width="200">
+            <h2 class="publication-heading additional-heading"><b>Additional Publications</b></h2>
+            <table class="publication-table" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+              <tbody>
+              <tr class="pub-row" onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
+                <td class="pub-image" style="padding:16px 20px;width:25%;vertical-align:middle">
+                  <img src="images/thesis.png" alt="Multi-Objective Evolutionary Optimization for the Discovery of Structurally Diverse and Active Compounds" style="border-style:none" width="200">
                 </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://arxiv.org/pdf/2312.00192.pdf">
-                    <papertitle>Benchmarking and Enhancing Disentanglement in Concept-Residual Models</papertitle> </a>
-                  </a>
+                <td class="pub-details" style="padding:16px 20px;width:75%;vertical-align:middle">
+                  <a href="https://github.com/SheltonZhaoK/MOGA_Coreset"><papertitle>Multi-Objective Evolutionary Optimization for the Discovery of Structurally Diverse and Active Compounds</papertitle></a>
                   <br>
-                  Renos Zabounidis, Ini Oguntola, <b>Konghao Zhao</b>, Joseph Campbell, Simon Stepputtis, Katia Sycara
+                  <span class="pub-authors"><strong>Konghao Zhao</strong>, Yimin Wang, O. Hernandez Segura, and Natalia Khuri</span>
                   <br>
-                    <em style="color: rgb(204, 29, 29)">Under Review</em>
+                  <span class="pub-venue">May 2026, ACM-BCB</span>
                   <br>
-                    [
-                    <a href="https://arxiv.org/pdf/2312.00192.pdf">arXiv</a> 
-                    ]
+                  <em class="pub-tag">Short Paper</em>
                   <br>
-                <a onclick="toggleDescription(this)" style="cursor: pointer; color: #2e4053;">▶ Show Abstract</a>
-                <div id="description" style="display:none;">
-                  <p>
-                    Concept bottleneck models (CBMs) are interpretable models that first predict a set of semantically meaningful features, i.e., concepts, from observations that are subsequently used to condition a downstream task.
-                    However, the model's performance strongly depends on the engineered features and can severely suffer from incomplete sets of concepts. 
-                    Prior works have proposed a side channel -- a residual -- that allows for unconstrained information flow to the downstream task, thus improving model performance but simultaneously introducing information leakage, which is undesirable for interpretability. 
-                    This work proposes three novel approaches to mitigate information leakage by disentangling concepts and residuals, investigating the critical balance between model performance and interpretability. 
-                    Through extensive empirical analysis on the CUB, OAI, and CIFAR 100 datasets, we assess the performance of each disentanglement method and provide insights into when they work best. 
-                    Further, we show how each method impacts the ability to intervene over the concepts and their subsequent impact on task performance.
-                  </p>
-                </div>
+                  <a onclick="toggleDescription(this)" class="abstract-toggle">▶ Show Abstract</a>
+                  <div class="paper-abstract" style="display:none;">
+                    <p>Quantitative Structure-Activity Relationship (QSAR) is a computational method used in drug discovery that models relationships between compounds’ physico-chemical properties and activities. Historically, QSAR models were linear, which limited their use to structurally similar molecules and optimization of their properties. Today, complex and non-linear relationships can be modeled using machine learning (ML), and ML-QSAR models can efficiently classify compounds of massive and structurally diverse chemical libraries. Nevertheless, the applicability domain and accuracy of ML-QSAR models remains limited due to two major challenges. First, the data used for training of these models is imbalanced, with a majority of training compounds being inactive. A related issue is the small size of the training data set itself. Although the chemical space of synthesizable compounds is unlimited, experimental screening data, which is used for training of ML-QSAR, is often small in size. Combined with the imbalance, this makes it difficult to train robust and generalizable models that can accurately predict the activity of compounds that are structurally dissimilar from the training set. The second challenge is due to the intended use of ML-QSAR models. The goal of virtual screening is to identify a small, relevant subset of compounds for experimental validation, but the criteria for this selection can vary greatly. For example, some screening campaigns seek compounds that are structurally similar to approved drugs, while others focus on the discovery of novel structures. This paper addresses these issues by formulating the problem of data selection as a multi-objective optimization task, and solving it using a multi-objective Genetic Algorithm. This approach provides a flexible and systematic way to select subsets of data tailored for different needs, taking into consideration competing objectives like structural diversity and class balance. Our work demonstrates that this method outperforms existing multi-objective optimization approaches and identifies structurally diverse compounds in a largescale virtual screening of over 1 million chemicals.</p>
+                  </div>
                 </td>
               </tr>
+              <tr class="pub-row" onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
+                <td class="pub-image" style="padding:16px 20px;width:25%;vertical-align:middle">
+                  <img src="images/scrnabench.png" alt="Data-Centric Framework for Testing and Benchmarking of scRNA-seq Pipelines" style="border-style:none" width="200">
+                </td>
+                <td class="pub-details" style="padding:16px 20px;width:75%;vertical-align:middle">
+                  <a href="https://www.dtrsociety.org/aihma2025/#Publications"><papertitle>Data-Centric Framework for Testing and Benchmarking of scRNA-seq Pipelines</papertitle></a>
+                  <br>
+                  <span class="pub-authors"><strong>Konghao Zhao</strong>, Nathan P. Whitener, and Natalia Khuri</span>
+                  <br>
+                  <span class="pub-venue">October 2025, AIHMA</span>
+                  <br>
+                  <em class="pub-tag">Full Article</em>
+                  <br>
+                  <a onclick="toggleDescription(this)" class="abstract-toggle">▶ Show Abstract</a>
+                  <div class="paper-abstract" style="display:none;">
+                    <p>Computational methods for the analysis of single-cell RNA sequencing data are driving advances in personalized medicine. Given the rapid integration of these complex tools into research and development pipelines, the systematic and reliable testing of computational methods is critical to ensure the integrity of derived insights. However, a significant gap exists in appropriate benchmarks and innovative frameworks for the systematic and rigorous evaluation of existing and emergent digital technologies. In this work, we present a new framework, powered by a software package called scrnabench, to conduct systematic testing and benchmarking of computational tools. This framework supports the development and evaluation of digital health technologies by ensuring reliable, stable, and trustworthy results. The package can be used to select the most appropriate method for data analyses, to evaluate emergent tools, and to identify the strengths and weaknesses of existing software. In addition, we leverage software engineering techniques of metamorphic testing to help uncover implementation errors, faults, and anomalies and increase trust in AI-driven techniques. The scrnabench package is open-source, accessible and extendable, and we demonstrate its unique features in several use-case scenarios</p>
+                  </div>
+                </td>
+              </tr>
+              <tr class="pub-row" onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
+                <td class="pub-image" style="padding:16px 20px;width:25%;vertical-align:middle">
+                  <img src="images/CBM.png" alt="Disentangled Concept-Residual Models: Bridging the Interpretability–Performance Gap for Incomplete Concept Sets" style="border-style:none" width="200">
+                </td>
+                <td class="pub-details" style="padding:16px 20px;width:75%;vertical-align:middle">
+                  <a href="https://openreview.net/forum?id=NKgNizwDa6"><papertitle>Disentangled Concept-Residual Models: Bridging the Interpretability–Performance Gap for Incomplete Concept Sets</papertitle></a>
+                  <br>
+                  <span class="pub-authors">Renos Zabounidis, Ini Oguntola, <strong>Konghao Zhao</strong>, Joseph Campbell, Simon Stepputtis, and Katia Sycara</span>
+                  <br>
+                  <span class="pub-venue">December 2025, TMLR</span>
+                  <br>
+                  <em class="pub-tag">Regular Paper</em>
+                  <br>
+                  <a onclick="toggleDescription(this)" class="abstract-toggle">▶ Show Abstract</a>
+                  <div class="paper-abstract" style="display:none;">
+                    <p>Deploying AI in high-stakes settings requires models that are not only accurate but also interpretable and amenable to human oversight. Concept Bottleneck Models (CBMs) support these goals by structuring predictions around human-understandable concepts, enabling interpretability and post-hoc human intervenability. However, CBMs rely on a ‘complete’ concept set, requiring practitioners to define and label enough concepts to match the predictive power of black-box models. To relax this requirement, prior work introduced residual connections that bypass the concept layer and recover information missing from an incomplete concept set. While effective in bridging the performance gap, these residuals can redundantly encode concept information, a phenomenon we term concept-residual overlap. In this work, we investigate the effects of concept-residual overlap and evaluate strategies to mitigate it. We (1) define metrics to quantify the extent of concept-residual overlap in CRMs; (2) introduce complementary metrics to evaluate how this overlap impacts interpretability, concept importance, and the effectiveness of concept-based interventions; and (3) present Disentangled Concept-Residual Models (D-CRMs), a general class of CRMs designed to mitigate this issue. Within this class, we propose a novel disentanglement approach based on minimizing mutual information (MI). Using CelebA, CIFAR100, AA2, CUB, and OAI, we show that standard CRMs exhibit significant concept-residual overlap, and that reducing this overlap with MI-based D-CRMs restores key properties of CBMs, including interpretability, functional reliance on concepts, and intervention robustness, without sacrificing predictive performance.</p>
+                  </div>
+                </td>
+              </tr>
+              <tr class="pub-row" onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
+                <td class="pub-image" style="padding:16px 20px;width:25%;vertical-align:middle">
+                  <img src="images/data_valuation.png" alt="An Evolutionary Approach to Data Valuation" style="border-style:none" width="200">
+                </td>
+                <td class="pub-details" style="padding:16px 20px;width:75%;vertical-align:middle">
+                  <a href="https://dl.acm.org/doi/10.1145/3535508.3545522"><papertitle>An Evolutionary Approach to Data Valuation</papertitle></a>
+                  <br>
+                  <span class="pub-authors">Sapan Bhandari, Nathan P. Whitener, <strong>Konghao Zhao</strong>, and Natalia Khuri</span>
+                  <br>
+                  <span class="pub-venue">August 2022, ACM-BCB</span>
+                  <br>
+                  <em class="pub-tag">Regular Paper</em>
+                  <br>
+                  <a onclick="toggleDescription(this)" class="abstract-toggle">▶ Show Abstract</a>
+                  <div class="paper-abstract" style="display:none;">
+                    <p>Data valuation in machine learning comprises computational methods for the estimation of the importance of individual training instances. It has been used to remove noise, uncover biases, and improve the accuracy of trained models. Current data valuation techniques do not scale up for large datasets and do not work for regression tasks, where the objective is to predict a numerical outcome rather than a small number of nominal class labels. In this work, an evolutionary approach for qualitative and quantitative data valuation, is presented. The proposed approach is tested on regression and classification benchmarks, and on several bioinformatics and health informatics datasets. In addition, models trained with most valuable subsets of data are validated on independently acquired tests, demonstrating the generalizability as well as the practical utility of the proposed approach.</p>
+                  </div>
+                </td>
+              </tr>
+              <tr class="pub-row" onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
+                <td class="pub-image" style="padding:16px 20px;width:25%;vertical-align:middle">
+                  <img src="images/multiTarget_integration.png" alt="Multi-Target Integration and Annotation of Single-Cell RNA-Sequencing Data" style="border-style:none" width="200">
+                </td>
+                <td class="pub-details" style="padding:16px 20px;width:75%;vertical-align:middle">
+                  <a href="https://dl.acm.org/doi/10.1145/3535508.3545511"><papertitle>Multi-Target Integration and Annotation of Single-Cell RNA-Sequencing Data</papertitle></a>
+                  <br>
+                  <span class="pub-authors">Natalia Khuri, Sapan Bhandari, Esteban Murillo Burford, Nathan P. Whitener, and <strong>Konghao Zhao</strong></span>
+                  <br>
+                  <span class="pub-venue">August 2022, ACM-BCB</span>
+                  <br>
+                  <em class="pub-tag">Short Paper</em>
+                  <br>
+                  <a onclick="toggleDescription(this)" class="abstract-toggle">▶ Show Abstract</a>
+                  <div class="paper-abstract" style="display:none;">
+                    <p>Cells are the building blocks of human tissues and organs, and the distributions of different cell-types change due to environmental or disease conditions and treatments. Single-cell RNA sequencing is used to study heterogeneity of cells in biological samples. To date, computational approaches aided in the discovery of dominant and rare cell-types and facilitated the construction of cell atlases. Integration of new data with the existing reference atlases is an emerging computational problem, and this paper proposes to frame it as a multi-target prediction task, solvable using supervised machine learning. We systematically and rigorously test 63 different predictors on synthetic benchmarks with different properties. The best performing predictor has high Cohen&#x27;s Kappa scores and low mean absolute errors in single-batch and multi-batch integration experiments.</p>
+                  </div>
+                </td>
+              </tr>
+              </tbody>
+            </table>
+          </section>
 
-              <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/scrnabench.png" alt="bow" style="border-style: none" width="200">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://github.com/NWhitener/scrnabench">
-                    <papertitle>scrnabench: A Package for Metamorphic Benchmarking of scRNA-seq Data Analysis Methods</papertitle> </a>
-                  </a>
-                  <br>
-                    Nathan P. Whitener, <b>Konghao Zhao</b>, Jason M. Grayson, Natalia Khuri
-                  <br>
-                    Bioinformatics
-                  <br>
-                    <em style="color: rgb(204, 29, 29)">Under Review</em>
-                  <br>
-                    [
-                    <a href="https://github.com/NWhitener/scrnabench">Code</a> 
-                    ]
-                  <br>
-                <a onclick="toggleDescription(this)" style="cursor: pointer; color: #2e4053;">▶ Show Abstract</a>
-                <div id="description" style="display:none;">
-                  <p>
-                    Coming soon
-                  </p>
-                </div>
-                </td>
-              </tr>
-                
-              <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/ML_IMS.jpg" alt="bow" style="border-style: none" width="200">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://dl.acm.org/doi/10.1145/3584371.3613072">
-                    <papertitle>An Ensemble Machine Learning Approach for Benchmarking and Selection of scRNA-seq Integration Methods</papertitle> </a>
-                  </a>
-                  <br>
-                    <b>Konghao Zhao</b>, Sapan Bhandari, Nathan P. Whitener, Jason M. Grayson, Natalia Khuri
-                  <br>
-                    October 2023, ACM-BCB
-                  <br>
-                    <em style="color: rgb(204, 29, 29)">Oral Presentation (Top 10% of all accepted papers)</em>
-                  <br>
-                    [
-                    <a href="data/An Ensemble Machine Learning Approach for Benchmarking and Selection of scRNA-seq Integration Methods.pdf">Paper</a> , 
-                    <a href="https://github.com/SheltonZhaoK/ML-IMS">Code</a> 
-                    ]
-                  <br>
-                <a onclick="toggleDescription(this)" style="cursor: pointer; color: #2e4053;">▶ Show Abstract</a>
-                <div id="description" style="display:none;">
-                  <p>
-                    Accurate integration of high-dimensional single-cell sequencing datasets is important for the construction of cell atlases and for the discovery of biomarkers. 
-                    Because the performance of integration methods varies in different scenarios and on different datasets, it is important to provide end users with an automated system for the benchmarking and selection of the best integration among several alternatives. 
-                    Here, we present a system that uses an ensemble of auditors, trained by supervised machine learning, which quantifies residual variability of integrated data and automatically selects the integration with the smallest difference between observed and expected batch effects.
-                    A rigorous and systematic validation was performed using 6 popular integration methods and 52 benchmark datasets. 
-                    Algorithmic and data biases were uncovered and shortcomings of existing validation metrics were examined. 
-                    Our results demonstrate the utility, validity, flexibility and consistency of the proposed approach.
-                  </p>
-                </div>
-                </td>
-              </tr>
-              
-                <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/MOGA.png" alt="bow" style="border-style: none" width="200">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://www.mdpi.com/2075-4426/13/2/183">
-                    <papertitle>Multi-Objective Genetic Algorithm for Cluster Analysis of Single-Cell Transcriptomes</papertitle> </a>
-                  </a>
-                  <br>
-                    <b>Konghao Zhao</b>, Jason M. Grayson, Natalia Khuri
-                  <br>
-                    January 2023, Journal of Personalized Medicine
-                  <br>
-                    <em style="color: rgb(204, 29, 29)">Monthly cover</em>
-                  <br>
-                    [
-                    <a href="data/Multi-Objective Genetic Algorithm for Cluster Analysis of Single-Cell Transcriptomes.pdf">Paper</a> , 
-                    <a href="https://github.com/SheltonZhaoK/Multi-Objective-Genetic-Algorithm-for-Cluster-Analysis">Code</a> 
-                    ]
-                  <br>
-                <a onclick="toggleDescription(this)" style="cursor: pointer; color: #2e4053;">▶ Show Abstract</a>
-                <div id="description" style="display:none;">
-                  <p>
-                    Cells are the basic building blocks of human organisms, and the identification of their types and states in transcriptomic data is an important and challenging task. 
-                    Many of the existing approaches to cell-type prediction are based on clustering methods that optimize only one criterion. 
-                    In this paper, a multi-objective Genetic Algorithm for cluster analysis is proposed, implemented, and systematically validated on 48 experimental and 60 synthetic datasets. 
-                    The results demonstrate that the performance and the accuracy of the proposed algorithm are reproducible, stable, and better than those of single-objective clustering methods. 
-                    Computational run times of multi-objective clustering of large datasets were studied and used in supervised machine learning to accurately predict the execution times of clustering of new single-cell transcriptomes.
-                  </p>
-                </div>
-                </td>
-              </tr>
-
-              <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/data_valuation.png" alt="bow" style="border-style: none" width="200">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://dl.acm.org/doi/10.1145/3535508.3545522">
-                    <papertitle>An Evolutionary Approach to Data Valuation</papertitle> </a>
-                  </a>
-                  <br>
-                    Natalia Khuri, Sapan Bhandari, Esteban Murillo Burford, Nathan P. Whitener and <b>Konghao Zhao</b>
-                  <br>
-                    August 2022, ACM-BCB
-                  <br>
-                    <em style="color: rgb(204, 29, 29)">Long Paper</em>
-                  <br>
-                    [
-                    <a href="data/An Evolutionary Approach to Data Valuation.pdf">Paper</a>
-                    ]
-                  <br>
-                <a onclick="toggleDescription(this)" style="cursor: pointer; color: #2e4053;">▶ Show Abstract</a>
-                <div id="description" style="display:none;">
-                  <p>
-                    Data valuation in machine learning comprises computational methods for the estimation of the importance of individual training instances. 
-                    It has been used to remove noise, uncover biases, and improve the accuracy of trained models. 
-                    Current data valuation techniques do not scale up for large datasets and do not work for regression tasks, where the objective is to predict a numerical outcome rather than a small number of nominal class labels. 
-                    In this work, an evolutionary approach for qualitative and quantitative data valuation, is presented. 
-                    The proposed approach is tested on regression and classification benchmarks, and on several bioinformatics and health informatics datasets. 
-                    In addition, models trained with most valuable subsets of data are validated on independently acquired tests, demonstrating the generalizability as well as the practical utility of the proposed approach.
-                  </p>
-                </div>
-                </td>
-              </tr>
-
-              <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/multiTarget_integration.png" alt="bow" style="border-style: none" width="200">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://dl.acm.org/doi/10.1145/3535508.3545511">
-                    <papertitle>Multi-target Integration and Annotation of Single-cell RNA-sequencing Data</papertitle> </a>
-                  </a>
-                  <br>
-                    Sapan Bhandari, Nathan P. Whitener, <b>Konghao Zhao</b> and Natalia Khuri
-                  <br>
-                    August 2022, ACM-BCB
-                  <br>
-                    <em style="color: rgb(204, 29, 29)">Short Paper</em>
-                  <br>
-                    [
-                    <a href="data/Multi-target integration and annotation of single-cell RNA-sequencing data.pdf">Paper</a>
-                    ]
-                  <br>
-                <a onclick="toggleDescription(this)" style="cursor: pointer; color: #51532e;">▶ Show Abstract</a>
-                <div id="description" style="display:none;">
-                  <p>
-                    Cells are the building blocks of human tissues and organs, and the distributions of different cell-types change due to environmental or disease conditions and treatments. 
-                    Single-cell RNA sequencing is used to study heterogeneity of cells in biological samples. 
-                    To date, computational approaches aided in the discovery of dominant and rare cell-types and facilitated the construction of cell atlases. 
-                    Integration of new data with the existing reference atlases is an emerging computational problem, and this paper proposes to frame it as a multi-target prediction task, solvable using supervised machine learning. 
-                    We systematically and rigorously test 63 different predictors on synthetic benchmarks with different properties. 
-                    The best performing predictor has high Cohen's Kappa scores and low mean absolute errors in single-batch and multi-batch integration experiments.
-                  </p>
-                </div>
-                </td>
-              </tr>
-
-          </tbody></table>
-          
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <h2><b>Miscellanea</b>
               <tr>
